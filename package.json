@@ -1,0 +1,23 @@
+{
+  "name": "argus-platform",
+  "version": "1.0.0",
+  "description": "AI-Powered Cybersecurity & Risk Management Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["cybersecurity", "risk-management", "saas", "enterprise"],
+  "author": "Argus Platform",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "body-parser": "^2.2.2",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "nodemailer": "^8.0.1"
+  }
+}
